@@ -1,0 +1,7 @@
+| Time (ns) | Operation      | Address | Data | Done |
+| --------- | -------------- | ------- | ---- | ---- |
+| 0         | Reset          | --      | --   | 0    |
+| 20        | Write Start    | 0x50    | 0x55 | 0    |
+| 30        | Write Complete | 0x50    | 0x55 | 1    |
+| 60        | Read Start     | 0x50    | 0xA5 | 0    |
+| 70        | Read Complete  | 0x50    | 0xA5 | 1    |
